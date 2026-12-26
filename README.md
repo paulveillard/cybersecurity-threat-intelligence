@@ -1083,7 +1083,14 @@ Frameworks, platforms and services for collecting, analyzing, creating and shari
             The open, distributed, machine and analyst-friendly threat intelligence repository. Made by and for incident responders.
         </td>
     </tr>
-</table>
+    <tr>
+        <td>
+            <a href="https://titanward.eu/" target="_blank">Titanward</a>
+        </td>
+        <td>
+            European zero-secret cybersecurity assessment and supplier drift monitoring platform with a free 60-second external posture check (TLS/P-256/hybrid PQC, DMARC/SPF, headers, CT shadow subdomains) and 10 stateless read-only keyless MCP &amp; A2A v1.0 threat-intel and compliance skills (CISA KEV, EU NIS2, Mosca PQC horizon).
+        </td>
+    </tr></table>
 
 **[`^        back to top        ^`](#)**
 
